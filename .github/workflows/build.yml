@@ -17,7 +17,8 @@ jobs:
           java-version: '17'
 
       - name: Install tools for fetch scripts
-        run: sudo apt-get update && sudo apt-get install -y bsdtar unzip
+        run: sudo apt-get update && sudo apt-get install -y libarchive-tools unzip
+        
 
       - name: Fetch proot
         run: ./scripts/fetch-proot.sh
